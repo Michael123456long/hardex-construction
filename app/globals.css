@@ -1,26 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 @import "tailwindcss";
 
 :root {
+  --navy: #0A1F44;
+  --cyan: #00AEEF;
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #172033;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Manrope', sans-serif;
+}
+
+::selection {
+  background: var(--cyan);
+  color: white;
+}
+
+.container-width {
+  width: min(1200px, 90%);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 100px;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #00AEEF, #68D5FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--cyan);
+  color: white;
+  padding: 15px 25px;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #008fc5;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 25px;
+  border: 1px solid white;
+  color: white;
+  font-weight: 700;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-block: 65px;
+  }
 }
