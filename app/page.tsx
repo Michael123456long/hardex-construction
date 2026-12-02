@@ -643,8 +643,7 @@ export default function Home() {
           </div>
 
           <p className="pt-7 text-center text-xs text-gray-500">
-            © {new Date().getFullYear()} HARDEX Building and Construction
-            Company. All rights reserved.
+           © 2026 HARDEX Building and Construction Company. All rights reserved.
           </p>
         </div>
       </footer>
