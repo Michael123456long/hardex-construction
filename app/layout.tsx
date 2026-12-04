@@ -3,8 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.hardexconstruction.co.ke"),
-
+metadataBase: new URL("https://hardex-construction-kmiv.vercel.app"),
   title: {
     default: "HARDEX Building & Construction Company | Kenya",
     template: "%s | HARDEX Construction",
